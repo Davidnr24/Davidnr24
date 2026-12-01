@@ -13,11 +13,11 @@ export const site = {
   domain: "david-navarro.dev",
   /**
    * Full Calendly event URL, eg.
-   * "https://calendly.com/david-navarro/free-consultation". While this is
+   * "https://calendly.com/david-navarlabs/30min". While this is
    * empty the agency pages keep the email CTA and no Calendly code is loaded
    * at all. Paste the link in and the booking calendar appears, with no other
    * change needed.
    */
-  calendlyUrl: "https://calendly.com/hi-david-navarro/30min" as string,
+  calendlyUrl: "https://calendly.com/david-navarlabs/30min" as string,
 } as const;
 
